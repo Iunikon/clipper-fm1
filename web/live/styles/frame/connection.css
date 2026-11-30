@@ -9,6 +9,7 @@
   .dvp > .dvn:first-child { border: 1px dashed var(--line-2); }
   .gate.hide { display: none; }
   .gate .box { width: min(520px, 100%); display: flex; flex-direction: column; gap: 16px; }
+  .gate .brand { display: block; align-self: flex-start; height: 44px; width: auto; margin: 8px 0 12px; }
   .gate h1 { font-size: 32px; font-weight: 800; letter-spacing: -.01em; }
   .gate p { color: var(--tx-2); font-size: 15px; line-height: 1.5; }
   .gate .btn { height: 52px; font-size: 15px; }
